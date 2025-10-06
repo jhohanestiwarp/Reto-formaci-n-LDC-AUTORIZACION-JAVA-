@@ -47,6 +47,10 @@ Este módulo es el más externo de la arquitectura, es el encargado de ensamblar
 **Los beans de los casos de uso se disponibilizan automaticamente gracias a un '@ComponentScan' ubicado en esta capa.**
 
 
+Descargar colletion postman:  https://www.mediafire.com/file/6yqloklbywvsq1v/Reto.java.postman_collection.json/file
+
+
+
 <img width="1483" height="758" alt="image" src="https://github.com/user-attachments/assets/bace7c97-7c94-420f-8874-ae7089ca6ad6" />
 
 
